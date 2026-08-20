@@ -1,1 +1,2 @@
-pritn("Olá,MUNDO!") 
+print("Olá,MUNDO!") 
+print("Oi denovo")
